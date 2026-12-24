@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "projectId": "silence",
+  "revision": 1,
+  "lengthTicks": 172800,
+  "chips": [
+    {
+      "id": "fc1",
+      "type": "fc"
+    },
+    {
+      "id": "op1",
+      "type": "opna"
+    }
+  ],
+  "tempoMap": [
+    {
+      "startTick": 0,
+      "endTick": 172800,
+      "startBpm": 120,
+      "endBpm": 120
+    }
+  ],
+  "meterMap": [
+    {
+      "tick": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [],
+  "instruments": [],
+  "assets": [],
+  "markers": [],
+  "sections": [],
+  "automation": [],
+  "exportSettings": {
+    "sampleRate": 48000,
+    "mp3Kbps": 192,
+    "tailMs": 0
+  }
+}

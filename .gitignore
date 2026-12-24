@@ -1,0 +1,28 @@
+# Build and packaging output
+/artifacts/
+/dist/
+bin/
+obj/
+/src/native/Kaboo.Chips.dll
+/src/native/Kaboo.Chips.exp
+/src/native/Kaboo.Chips.lib
+
+# User projects are stored under output/
+/output/
+
+# Generated output beside a project file
+exports/
+previews/
+history/
+.kaboo.lock
+project.json.*
+
+# Local IDE and Python caches
+.vs/
+*.user
+__pycache__/
+*.py[cod]
+
+# Operating system metadata
+Thumbs.db
+.DS_Store

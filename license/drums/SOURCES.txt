@@ -1,0 +1,10 @@
+Virtuosity Drums — CC0 1.0, see CC0.txt
+Versilian Studios / Karoryfer, performance by Austin McMahon.
+https://github.com/sfzinstruments/virtuosity_drums/tree/9f04cf9a734527edfbb0a4eee1f674e45bbf71bc
+Converted with ffmpeg -ar 48000 -ac 1 -c:a pcm_s16le
+1.wav  Samples/mid/kick/mid_kick_snon_vl3_rr4.flac
+2.wav  Samples/mid/snare/mid_snare_center_vl32.flac
+3.wav  Samples/mid/ride/mid_ride_ride_vl3_rr1.flac
+4.wav  Samples/mid/hh/mid_hh_closed_vl3_rr4.flac
+5.wav  Samples/mid/ltom/mid_ltom_center_vl5.flac
+6.wav  Samples/mid/snare/mid_snare_rimshot_vl6.flac
