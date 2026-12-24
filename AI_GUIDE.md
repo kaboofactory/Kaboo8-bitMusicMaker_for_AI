@@ -45,3 +45,7 @@ inspectで対象トラックとイベントのIDを取得する。音符の追�
 - エラー時は入力不正（2）、版競合（3）、素材・依存・出力エラー（4）を区別し、原因、未完の処理、回収可能なWAVの場所を伝える。
 
 [プロジェクト形式](specification/project_format.md) ／ [JSON Schema](specification/schemas/project.schema.json) ／ [出力仕様](specification/export_spec.md)
+
+## 作曲の品質
+
+作曲や音楽的な修正では[AI作曲ガイド](specification/composition_guide.md)から該当分野と[品質評価](specification/composition/quality_check.md)を参照する。試聴できない場合はデータで確認した内容と未試聴の項目を区別する。
